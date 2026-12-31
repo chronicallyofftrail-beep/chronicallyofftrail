@@ -1,0 +1,4 @@
+/media/*
+  Cache-Control: public, max-age=86400
+/content/*
+  Cache-Control: no-cache

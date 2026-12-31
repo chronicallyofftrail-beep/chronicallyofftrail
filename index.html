@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronically Offtrail — Creator Portfolio</title>
+<meta name="description" content="Lisa of Chronically Offtrail: a Wisconsin creator, teacher and storyteller making content about living, working, traveling and getting outside with chronic illness and disability.">
+<meta property="og:title" content="Chronically Offtrail — Creator Portfolio">
+<meta property="og:description" content="Chronic illness. Real life. Still out here. Paid partnerships, UGC and destination storytelling.">
+<meta property="og:image" content="/media/hero-lisa.jpg">
+<link rel="icon" href="/media/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#354735; --cream:#EDE8DC; --sage:#A6AD91; --rust:#A65E43; --tan:#D8C5A5;
+    --ink:#2a332a; --paper:#F6F2E9;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--cream);color:var(--ink);font-family:'DM Sans',system-ui,sans-serif;line-height:1.6;font-size:17px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--forest);line-height:1.15}
+  a{color:var(--rust)}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--rust);margin-bottom:12px}
+
+  header.hero{background:var(--forest);color:var(--cream);padding:72px 0 64px}
+  .hero h1{color:var(--cream);font-size:clamp(40px,7vw,68px);font-weight:700}
+  .hero .handle{font-size:18px;color:var(--tan);margin-top:6px}
+  .hero p.lede{font-size:clamp(19px,2.4vw,23px);max-width:640px;margin-top:28px;color:var(--cream)}
+  .hero .eyebrow{color:var(--tan)}
+  .pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+  .pill{border:1px solid var(--sage);color:var(--cream);padding:6px 14px;border-radius:999px;font-size:14px}
+
+  section{padding:64px 0;border-bottom:1px solid var(--tan)}
+  section h2{font-size:clamp(28px,4vw,38px);margin-bottom:20px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  @media(max-width:720px){.two{grid-template-columns:1fr}}
+
+  .card{background:var(--paper);border-radius:16px;padding:26px;border:1px solid var(--tan)}
+  .card h3{font-size:21px;margin-bottom:8px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  @media(max-width:780px){.grid3{grid-template-columns:1fr}}
+
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+  @media(max-width:600px){.stats{grid-template-columns:1fr}}
+  .stat{background:var(--forest);color:var(--cream);border-radius:16px;padding:22px}
+  .stat .num{font-family:'Fraunces',serif;font-size:36px;font-weight:700}
+  .stat .lbl{font-size:14px;color:var(--tan)}
+
+  .todo{border:2px dashed var(--rust);background:#f3e6dc;color:var(--rust);font-weight:700}
+  .todo .num{color:var(--rust)}
+  .stat.todo .lbl{color:var(--rust)}
+
+  ul.clean{list-style:none}
+  ul.clean li{padding:10px 0 10px 28px;position:relative;border-bottom:1px solid var(--tan)}
+  ul.clean li:last-child{border-bottom:none}
+  ul.clean li::before{content:"";position:absolute;left:4px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--sage)}
+  ul.wont li::before{background:var(--rust)}
+
+  .post{display:flex;flex-direction:column}
+  a.card.post:hover{border-color:var(--rust)}
+  .post .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--rust);font-weight:700}
+  .post a.btn{margin-top:16px}
+  a.btn{display:inline-block;background:var(--rust);color:var(--cream);text-decoration:none;padding:10px 18px;border-radius:999px;font-weight:700;font-size:15px}
+  a.btn.ghost{background:transparent;border:2px solid var(--forest);color:var(--forest)}
+
+  .samples{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .brands{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+  .brand{background:var(--sage);color:var(--forest);font-weight:700;padding:8px 18px;border-radius:10px}
+
+  footer{background:var(--forest);color:var(--cream);padding:64px 0;text-align:center}
+  footer h2{color:var(--cream);font-size:clamp(30px,5vw,44px)}
+  footer p{color:var(--tan);margin:14px auto 26px;max-width:520px}
+  footer .email{font-size:20px;color:var(--cream);font-weight:700}
+  footer .sub{font-size:14px;color:var(--sage);margin-top:24px}
+  .spot{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+  @media(max-width:720px){.spot{grid-template-columns:1fr}.spot img{max-width:260px}}
+  .spot img{width:100%;border-radius:16px;display:block;border:1px solid var(--tan)}
+  .stats.six .stat .num{font-size:30px}
+  @media(max-width:600px){.stats.six{grid-template-columns:1fr 1fr;gap:12px}.stats.six .stat{padding:16px}}
+  .note{font-size:15px;margin-top:16px}
+
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:48px;align-items:center}
+  @media(max-width:780px){.hero-grid{grid-template-columns:minmax(0,1fr)}.hero-photo{max-width:280px}}
+  .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px;display:block;border:4px solid var(--sage)}
+  .tagline{font-family:'Fraunces',Georgia,serif;font-size:clamp(22px,3vw,28px);color:var(--tan);margin-top:18px}
+  .ugc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:24px}
+  @media(max-width:700px){.ugc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .ugc a{text-decoration:none;color:inherit;display:block}
+  .ugc img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;display:block;border:1px solid var(--tan)}
+  .ugc .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-top:10px}
+  .ugc h3{font-size:18px;margin-top:2px}
+  .grid3 .card h3{font-size:20px}
+  .stats.dated{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats.dated .stat .num{font-size:30px}
+  .creds{font-size:15px;margin-top:16px;padding-top:16px;border-top:1px solid var(--tan)}
+  footer .avail{color:var(--cream);font-size:18px;margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Creator portfolio</div>
+      <h1>Chronically Offtrail</h1>
+      <div class="handle">@ChronicallyOfftrail · by Lisa</div>
+      <div class="tagline">Chronic illness. Real life. Still out here.</div>
+      <p class="lede">I'm Lisa, a Wisconsin-based creator, teacher and multimedia storyteller. I show what it's like to live, work, travel and get outside with chronic illness and disability, through honest product experiences, accessible adventures and a lot of dry humor.</p>
+      <div class="pills">
+        <span class="pill">EDS + chronic pain</span>
+        <span class="pill">Rollator user</span>
+        <span class="pill">Special ed teacher</span>
+        <span class="pill">Yoga teacher</span>
+        <span class="pill">Mom of 2 · Wisconsin</span>
+      </div>
+    </div>
+    <div class="hero-photo"><img src="media/hero-lisa.jpg" alt="Lisa in a blue knit hat and cream scarf on a bridge over a winter river"></div>
+  </div>
+</header>
+
+<section id="videos">
+  <style>
+    .vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:24px}
+    @media(max-width:900px){.vids{grid-template-columns:repeat(3,minmax(0,1fr))}}
+    @media(max-width:620px){.vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+    .vid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:var(--forest);display:block;border:1px solid var(--tan)}
+    .vid .tag{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--rust);font-weight:700;margin-top:10px}
+    .vid h3{font-size:18px;margin-top:2px}
+    .vid p{font-size:15px;margin-top:4px}
+    .vid a{font-size:14px;font-weight:700}
+  </style>
+  <div class="wrap">
+    <div class="eyebrow">Watch my work</div>
+    <h2>Videos</h2>
+    <p>Tap any video to play it with sound.</p>
+    <div class="vids" id="vids"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap spot">
+    <a href="https://www.instagram.com/p/Df5_j_gJ3Qu/" style="display:block;text-decoration:none"><img src="media/cover-breakout.jpg" alt="Triptan side effects reel cover"><span style="display:block;margin-top:10px;color:var(--rust);font-weight:700;font-size:15px">Watch on Instagram →</span></a>
+    <div>
+      <div class="eyebrow">Breakout reel · November 2026</div>
+      <h2>68,000 views and still climbing</h2>
+      <p>It started with a simple check-in: I asked my audience how they explain what it feels like to be on triptans, the migraine meds a lot of them take. That reel got <a href="https://www.instagram.com/p/DfxgTz1J4VI/">almost 24K views and 146 comments</a>. Then I made a follow-up reading some of their answers, and that one took off. It wasn't sponsored and it wasn't a product review. People sent it to friends, saved it and kept adding their own stories in the comments. Almost all of those views came from people who didn't follow me yet.</p>
+      <div class="stats six">
+        <div class="stat"><div class="num">68K</div><div class="lbl">views</div></div>
+        <div class="stat"><div class="num">58K</div><div class="lbl">unique viewers</div></div>
+        <div class="stat"><div class="num">98.3%</div><div class="lbl">non-followers</div></div>
+        <div class="stat"><div class="num">911</div><div class="lbl">shares</div></div>
+        <div class="stat"><div class="num">858</div><div class="lbl">saves</div></div>
+        <div class="stat"><div class="num">493</div><div class="lbl">comments</div></div>
+      </div>
+      <p class="note">It has 4,000 likes and brought in 289 new followers. About 11% of viewers liked, commented, shared or saved it, and people watched for almost a minute on average. Instagram rated its share, save and like rates higher than my typical reel, and its skip rate lower.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">On the feed</div>
+    <h2>Featured Offtrail posts</h2>
+    <div class="grid3">
+      <a class="card post" href="https://www.instagram.com/p/De4qalDJdyz/" style="text-decoration:none;color:inherit;padding:0;overflow:hidden"><img src="media/cover-armbie.jpg" alt="Armbie reel cover" style="width:100%;aspect-ratio:232/256;object-fit:cover;display:block"><div style="padding:18px 22px 22px"><div class="tag">Product review</div><h3>Armbie</h3><span style="color:var(--rust);font-weight:700;font-size:15px">Watch on Instagram →</span></div></a>
+      <a class="card post" href="https://www.instagram.com/p/DfBH6NxJ-q-/" style="text-decoration:none;color:inherit;padding:0;overflow:hidden"><img src="media/cover-grace-able.jpg" alt="Grace &amp; Able arthritis gloves reel cover" style="width:100%;aspect-ratio:232/256;object-fit:cover;display:block"><div style="padding:18px 22px 22px"><div class="tag">Product review</div><h3>Grace &amp; Able arthritis gloves</h3><span style="color:var(--rust);font-weight:700;font-size:15px">Watch on Instagram →</span></div></a>
+      <a class="card post" href="https://www.instagram.com/p/DeK6AcnJwck/" style="text-decoration:none;color:inherit;padding:0;overflow:hidden"><img src="media/cover-oval8.jpg" alt="Oval-8 splints reel cover" style="width:100%;aspect-ratio:232/256;object-fit:cover;display:block"><div style="padding:18px 22px 22px"><div class="tag">Product review</div><h3>Oval-8 splints</h3><span style="color:var(--rust);font-weight:700;font-size:15px">Watch on Instagram →</span></div></a>
+    </div>
+    <h3 style="margin-top:40px;font-size:24px">What my audience engages with most</h3>
+    <ul class="clean" style="margin-top:8px">
+      <li>"The migraine community describing triptan side effects is a genre of literature all its own" — 68K views, 911 shares</li>
+      <li><a href="https://www.instagram.com/p/DfxgTz1J4VI/">"Chronic migraine girlies, check in: if you take some form of a triptan, how do you describe this feeling to others?"</a> — 24K views, 146 comments</li>
+      <li>"Hypermobile shoulders: would supporting my arms help?" — my top product reel for interactions</li>
+      <li>"Hand pain? Same."</li>
+      <li>"My pain is chronic and the equipment is iconic"</li>
+      <li>"Before you spend money on Oval-8 splints, watch this" — a straight product review</li>
+    </ul>
+    <p style="margin-top:14px">Practical, product-specific content about pain and hypermobility gets my audience talking, and honest, funny takes on shared experiences like migraine meds get them sharing.</p>
+  </div>
+</section>
+
+<section id="destination">
+  <style>
+    .dest{max-width:720px}
+        .dest video{width:100%;aspect-ratio:9/16;border-radius:16px;background:#000;display:block;border:1px solid var(--tan)}
+    .shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}
+    @media(max-width:600px){.shots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    .shots figure{margin:0}
+    .shots img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+    .shots figcaption{font-size:14px;margin-top:6px;color:var(--forest)}
+  </style>
+  <div class="wrap">
+    <div class="dest">
+      <video src="merrill-reel.mp4" poster="media/merrill-poster.jpg" controls playsinline preload="metadata" aria-label="Two days of winter adventure in Merrill, Wisconsin reel"></video>
+      <div>
+        <div class="eyebrow">Destination work · December 2026</div>
+        <h2>Lincoln County, Wisconsin, in winter</h2>
+        <p>A paid destination assignment through Shrpa: two days filming people outdoors around the lakes, rivers and trails near Merrill, across 10 locations. Stops included Council Grounds State Park, Stange's Park, Tug Lake, Grandfather Falls, the Ice Age Trail and Lake Alexander, where I caught a juvenile bald eagle on camera. You can watch the finished reel in my videos above.</p>
+        <p style="margin-top:14px">I'm a Wisconsin native, so I know how to get outside when it's cold and the days are short. I shoot it the way my audience lives it: planned around energy, weather and what my body can do that day.</p>
+      </div>
+    </div>
+    <div class="shots">
+      <figure><img src="media/merrill-map.jpg" alt="Lisa in an orange hat and binoculars reading a trail map" loading="lazy"><figcaption>Council Grounds State Park</figcaption></figure>
+      <figure><img src="media/merrill-tug-lake.jpg" alt="Lisa looking through binoculars on snowy, frozen Tug Lake" loading="lazy"><figcaption>Tug Lake</figcaption></figure>
+      <figure><img src="media/merrill-eagle.jpg" alt="Juvenile bald eagle perched in bare winter branches" loading="lazy"><figcaption>Lake Alexander</figcaption></figure>
+      <figure><img src="media/merrill-falls.jpg" alt="Rapids below the Grandfather Falls dam in winter" loading="lazy"><figcaption>Grandfather Falls</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="ugc">
+  <div class="wrap">
+    <div class="eyebrow">UGC samples · via Limi Creative</div>
+    <h2>See how I film</h2>
+    <p>My UGC work lives under Limi Creative. These show my range across formats, from testimonials to a recurring series.</p>
+    <div class="ugc">
+      <a href="https://www.instagram.com/reel/DfSF61AAvpX/"><img src="media/ugc-gloves.jpg" alt="Gloves testimonial reel cover"><div class="tag">Testimonial</div><h3>Typing gloves</h3></a>
+      <a href="https://www.instagram.com/reel/Dg6dugeR42X/"><img src="media/ugc-mousse.jpg" alt="Hair mousse demo reel cover"><div class="tag">Product demo</div><h3>Curl mousse</h3></a>
+      <a href="https://www.instagram.com/reel/Dglx0MJAmZ_/"><img src="media/ugc-apartment.jpg" alt="Help Me Apartment reel cover"><div class="tag">Home + lifestyle</div><h3>Help Me Apartment</h3></a>
+      <a href="https://www.instagram.com/reel/DgV28BixVn8/"><img src="media/ugc-coffee.jpg" alt="Coffee Quest Peppermint Edition reel cover"><div class="tag">Series</div><h3>Coffee Quest</h3></a>
+    </div>
+    <p style="margin-top:22px"><a href="https://claude.ai/artifact/3b2MK4RygW8qNfHYc4gyDV">Full UGC portfolio →</a></p>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">About me</div>
+      <h2>A storyteller with a body that doesn't cooperate</h2>
+      <p>I've spent 18 years in education. I taught English for over a decade, journalism included, and now I teach middle school special education. I'm also a yoga teacher, a photographer and a mom of two, and I live with EDS, chronic pain and 30 years of migraines.</p>
+      <p style="margin-top:14px">My teaching background shapes how I make content. I know how to research a topic, explain complicated things clearly, get good visuals and make people feel included. My lived experience is a perspective you still don't see much in advertising, outdoor recreation or travel.</p>
+      <p class="creds">I helped found a multimedia journalism program, trained at ASU's Walter Cronkite School of Journalism institute for teachers and was a PBS NewsHour Student Reporting Labs fellow.</p>
+    </div>
+    <div>
+      <div class="eyebrow">Instagram performance · 30 days to Dec 14, 2026</div>
+      <h2>My audience</h2>
+      <p>People living with chronic illness, chronic pain and disability who are tired of toxic positivity and products that promise everything. They want to know what works, what's worth the money and how to get through an ordinary day.</p>
+      <div class="stats dated">
+        <div class="stat"><div class="num">217K+</div><div class="lbl">views</div></div>
+        <div class="stat"><div class="num">117K</div><div class="lbl">unique viewers</div></div>
+        <div class="stat"><div class="num">+734</div><div class="lbl">net new followers</div></div>
+        <div class="stat"><div class="num">93%</div><div class="lbl">reach to non-followers</div></div>
+        <div class="stat"><div class="num">97%</div><div class="lbl">women</div></div>
+        <div class="stat"><div class="num">1,500+</div><div class="lbl">followers</div></div>
+      </div>
+      <p class="note">96% of my views come from reels, so your product gets seen by new people, not the same small circle. 2,600 people visited my profile in those 30 days.</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="eyebrow">What I make</div>
+    <h2>Content for brands</h2>
+    <div class="grid3">
+      <div class="card"><h3>Sponsored content</h3><p>Your product worked into real posts for my community, through a normal week of teaching, parenting and flare days.</p></div>
+      <div class="card"><h3>UGC production</h3><p>Scripted and unscripted vertical video you can run on your own channels or in paid ads.</p></div>
+      <div class="card"><h3>Destination storytelling</h3><p>Travel photos, short-form video and itineraries, like my paid winter shoot in Lincoln County.</p></div>
+      <div class="card"><h3>Accessible adventure</h3><p>Getting outdoors as someone with chronic pain and a rollator: what's doable, what to plan for and what's worth it.</p></div>
+      <div class="card"><h3>Product demos</h3><p>How I use it with hypermobile joints: what I adjust, what I skip and who it's good for.</p></div>
+      <div class="card"><h3>Educational content</h3><p>Well-researched explainers and saveable carousels that make health and accessibility topics easy to follow.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="approach">
+  <div class="wrap two">
+    <div>
+      <div class="eyebrow">How I work</div>
+      <h2>My approach to brand partnerships</h2>
+      <p>My audience trusts me because I'm specific, upfront and a little irreverent. I share what works for my body, say out loud that bodies are different and handle health content carefully. Every partnership starts with a real connection to the product, the experience or the mission.</p>
+    </div>
+    <div>
+      <ul class="clean">
+        <li>I name accommodations out loud and don't apologize for needing them.</li>
+        <li>I'm specific about my body, so viewers can tell if a product fits theirs.</li>
+        <li>I'm funny about it. Chronic illness is a lot, and laughing helps.</li>
+        <li>I never call anything a cure, and I won't pretend a product worked when it didn't.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="collabs">
+  <div class="wrap">
+    <div class="eyebrow">Brands I've worked with</div>
+    <h2>Recent collabs</h2>
+    <div class="brands">
+      <span class="brand">Shrpa × Lincoln County, WI</span>
+      <span class="brand">Armbie</span>
+      <span class="brand">Grace &amp; Able</span>
+      <span class="brand">Juno</span>
+      <span class="brand">Blossom</span>
+      <span class="brand">Glimmr</span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Let's create something together</h2>
+    <p class="avail">Available for paid brand partnerships, UGC production, destination collaborations and long-term ambassador work.</p>
+    <p>Have a campaign in mind? I'd love to hear about it.</p>
+    <div class="email"><a href="mailto:collabs@chronicallyofftrail.com" style="color:inherit;text-decoration:none">collabs@chronicallyofftrail.com</a></div>
+    <div class="sub">Instagram: @ChronicallyOfftrail · UGC: @limicreative (heylimicreative@gmail.com)</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var box=document.getElementById('vids');
+  function esc(t){var d=document.createElement('div');d.textContent=t||'';return d.innerHTML}
+  fetch('/content/videos.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(data){
+    (data.videos||[]).forEach(function(v){
+      if(!v.video)return;
+      var el=document.createElement('div');el.className='vid';
+      el.innerHTML='<video controls playsinline preload="none"'+(v.poster?' poster="'+esc(v.poster)+'"':'')+' src="'+esc(v.video)+'" aria-label="'+esc(v.title)+'"></video>'+
+        (v.tag?'<div class="tag">'+esc(v.tag)+'</div>':'')+'<h3>'+esc(v.title)+'</h3>'+
+        (v.description?'<p>'+esc(v.description)+'</p>':'')+
+        (v.instagram?'<a href="'+esc(v.instagram)+'">See it on Instagram →</a>':'');
+      box.appendChild(el);
+    });
+    if(!box.children.length)document.getElementById('videos').style.display='none';
+    box.addEventListener('play',function(e){
+      box.querySelectorAll('video').forEach(function(o){if(o!==e.target)o.pause()});
+    },true);
+  }).catch(function(){document.getElementById('videos').style.display='none'});
+})();
+</script>
+</body>
+</html>
