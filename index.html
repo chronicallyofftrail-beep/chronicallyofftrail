@@ -76,6 +76,7 @@
   .spot{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
   @media(max-width:720px){.spot{grid-template-columns:1fr}.spot img{max-width:260px}}
   .spot img{width:100%;border-radius:16px;display:block;border:1px solid var(--tan)}
+  @media(max-width:720px){.spot video{max-width:300px}}
   .stats.six .stat .num{font-size:30px}
   @media(max-width:600px){.stats.six{grid-template-columns:1fr 1fr;gap:12px}.stats.six .stat{padding:16px}}
   .note{font-size:15px;margin-top:16px}
@@ -140,7 +141,7 @@
 
 <section id="work">
   <div class="wrap spot">
-    <a href="https://www.instagram.com/p/Df5_j_gJ3Qu/" style="display:block;text-decoration:none"><img src="media/cover-breakout.jpg" alt="Triptan side effects reel cover"><span style="display:block;margin-top:10px;color:var(--rust);font-weight:700;font-size:15px">Watch on Instagram →</span></a>
+    <div><video src="/media/triptan-breakout.mp4" poster="/media/triptan-breakout-cover.jpg" controls playsinline preload="none" aria-label="Triptan side effects breakout reel" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;display:block;background:var(--forest);border:1px solid var(--tan)"></video><a href="https://www.instagram.com/p/Df5_j_gJ3Qu/" style="display:block;margin-top:10px;color:var(--rust);font-weight:700;font-size:15px;text-decoration:none">See it on Instagram →</a></div>
     <div>
       <div class="eyebrow">Breakout reel · November 2026</div>
       <h2>68,000 views and still climbing</h2>
